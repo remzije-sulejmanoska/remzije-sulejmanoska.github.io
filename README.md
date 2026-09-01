@@ -36,3 +36,16 @@ All content lives in `src/components/`:
 - `Contact.jsx` — footer / contact section
 
 Edit the data arrays at the top of each file to update content.
+
+## Deployment (GitHub Pages)
+
+This repo is set up to auto-deploy to GitHub Pages on every push to `main`,
+via `.github/workflows/deploy.yml`.
+
+**One-time setup on GitHub:**
+1. Repo name must be exactly `<username>.github.io` for the root domain
+   (e.g. `remzije-sulejmanoska.github.io`).
+2. Go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+3. Push to `main` — the workflow builds and deploys automatically.
+
+The site will be live at `https://<username>.github.io`.
