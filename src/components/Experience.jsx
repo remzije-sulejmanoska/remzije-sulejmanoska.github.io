@@ -3,7 +3,8 @@ const experience = [
     role: 'STEM, Programming & Robotics Instructor',
     org: 'Center for Education and Innovative Learning – STEMLab',
     location: 'Tetovo, North Macedonia',
-    dates: 'Jan 2026 – Present'
+    dates: 'Jan 2026 – Present',
+    current: true
   },
   {
     role: 'Data Scientist Intern',
@@ -27,22 +28,29 @@ const experience = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-3xl px-6 py-16">
+    <section id="experience" className="mx-auto max-w-4xl px-6 py-16">
       <h2 className="font-serif text-2xl font-semibold text-ink">Experience</h2>
 
-      <div className="mt-8 space-y-6">
+      <ol className="mt-10 border-l border-line pl-8">
         {experience.map((e) => (
-          <div key={e.role + e.org} className="flex flex-col gap-1 border-t border-line pt-6 sm:flex-row sm:items-baseline sm:justify-between">
-            <div>
+          <li key={e.role + e.org} className="relative pb-10 last:pb-0">
+            <span
+              className={`absolute -left-[calc(2rem+4.5px)] top-1.5 h-[9px] w-[9px] rounded-full ${
+                e.current ? 'bg-cobalt' : 'border-2 border-line bg-paper'
+              }`}
+            />
+            <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
               <p className="font-medium text-ink">{e.role}</p>
-              <p className="text-sm text-ink-soft">{e.org} · {e.location}</p>
+              <p className="text-sm text-muted">{e.dates}</p>
             </div>
-            <p className="text-sm text-muted">{e.dates}</p>
-          </div>
+            <p className="mt-0.5 text-sm text-ink-soft">
+              {e.org} · {e.location}
+            </p>
+          </li>
         ))}
-      </div>
+      </ol>
 
-      <div className="mt-14 border-t border-line pt-6">
+      <div className="mt-4 border-t border-line pt-10">
         <h2 className="font-serif text-2xl font-semibold text-ink">Education</h2>
         <div className="mt-6 flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
           <div>

@@ -22,13 +22,14 @@ const publications = [
 
 export default function Publications() {
   return (
-    <section id="publications" className="mx-auto max-w-3xl px-6 py-16">
+    <section id="publications" className="mx-auto max-w-4xl px-6 py-16">
       <h2 className="font-serif text-2xl font-semibold text-ink">Publications</h2>
 
       <div className="mt-8 space-y-10">
         {publications.map((p) => (
-          <article key={p.title} className="border-t border-line pt-6">
-            <h3 className="font-serif text-xl font-medium leading-snug text-ink">{p.title}</h3>
+          <article key={p.title} className="group relative border-t border-line pt-6 pl-5">
+            <span className="absolute -left-px top-6 h-0 w-px bg-cobalt transition-all duration-300 group-hover:h-[calc(100%-2rem)]" />
+            <h3 className="font-serif text-xl font-medium leading-snug text-ink transition-colors group-hover:text-cobalt-dark">{p.title}</h3>
             <p className="mt-2 text-sm text-cobalt">
               {p.venue}, {p.date}
             </p>

@@ -35,7 +35,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="mx-auto max-w-3xl px-6 py-16">
+    <section id="projects" className="mx-auto max-w-4xl px-6 py-16">
       <h2 className="font-serif text-2xl font-semibold text-ink">Projects</h2>
       <p className="mt-2 max-w-prose text-[15px] text-muted">
         Most of my research becomes working software rather than staying a report.
@@ -43,9 +43,10 @@ export default function Projects() {
 
       <div className="mt-8 space-y-10">
         {projects.map((p) => (
-          <article key={p.name} className="border-t border-line pt-6">
+          <article key={p.name} className="group relative border-t border-line pt-6 pl-5">
+            <span className="absolute -left-px top-6 h-0 w-px bg-cobalt transition-all duration-300 group-hover:h-[calc(100%-2rem)]" />
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-              <h3 className="font-serif text-xl font-medium text-ink">{p.name}</h3>
+              <h3 className="font-serif text-xl font-medium text-ink transition-colors group-hover:text-cobalt-dark">{p.name}</h3>
               <a
                 href={p.href}
                 target="_blank"
