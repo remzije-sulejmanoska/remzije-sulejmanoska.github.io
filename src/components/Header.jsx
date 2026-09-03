@@ -26,12 +26,20 @@ export default function Header() {
         <a href="#top" className="font-serif text-lg font-semibold text-ink">
           Remzije Sulejmanoska
         </a>
-        <nav className="hidden gap-7 text-sm text-ink-soft sm:flex">
+        <nav className="hidden items-center gap-7 text-sm text-ink-soft sm:flex">
           {links.map((l) => (
             <a key={l.href} href={l.href} className="transition-colors hover:text-cobalt">
               {l.label}
             </a>
           ))}
+          <a
+            href="/CV.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="rounded-full border border-cobalt/30 px-4 py-1.5 text-cobalt-dark transition-colors hover:border-cobalt hover:bg-cobalt/5"
+          >
+            CV
+          </a>
         </nav>
       </div>
     </header>

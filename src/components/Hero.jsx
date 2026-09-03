@@ -35,7 +35,19 @@ export default function Hero() {
             UBS and EUTech Engineers Association.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <a
+              href="/CV.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-cobalt px-5 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-cobalt-dark"
+            >
+              Download CV
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
             <a
               href="mailto:remzije.sulejmanoska@gmail.com"
               className="text-ink underline decoration-line underline-offset-4 hover:decoration-cobalt"
