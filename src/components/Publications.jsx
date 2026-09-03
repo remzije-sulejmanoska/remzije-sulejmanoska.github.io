@@ -6,7 +6,8 @@ const publications = [
     description:
       'Designed and validated a hardware prototype for an AI-ready IoT smart irrigation system using ESP32 sensors, covering sensor integration, real-time data collection, and a system architecture built to support future AI-driven irrigation decisions.',
     authors: 'R. Sulejmanoska, F. Halili, M. Kasa Halili',
-    status: 'Accepted for presentation and publication'
+    status: 'Accepted for presentation & publication · Split, Croatia · Sept 17–19, 2026',
+    link: null // TODO: add DOI / IEEE Xplore link once published
   },
   {
     title:
@@ -16,7 +17,8 @@ const publications = [
     description:
       'Applied K-Means clustering and a leakage-free trend classification model, evaluated with Leave-One-Out cross-validation, to analyze enrollment patterns at the University of Tetova and produce short-term enrollment forecasts.',
     authors: 'R. Sulejmanoska, F. Halili, M. Kasa Halili',
-    status: 'Accepted for publication · Scopus-indexed'
+    status: 'Accepted for publication · Scopus-indexed',
+    link: null // TODO: add DOI once published
   }
 ];
 
@@ -36,7 +38,22 @@ export default function Publications() {
             <p className="mt-3 max-w-prose text-[15px] leading-relaxed text-ink-soft">
               {p.description}
             </p>
-            <p className="mt-3 text-sm text-muted">{p.authors} · {p.status}</p>
+            <p className="mt-3 text-sm text-muted">
+              {p.authors} · {p.status}
+              {p.link && (
+                <>
+                  {' · '}
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-cobalt underline decoration-cobalt/30 underline-offset-4 hover:decoration-cobalt"
+                  >
+                    View paper
+                  </a>
+                </>
+              )}
+            </p>
           </article>
         ))}
       </div>

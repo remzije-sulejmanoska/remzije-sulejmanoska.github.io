@@ -21,9 +21,15 @@ export default function Contact() {
         </div>
       </div>
 
-      <p className="mt-16 text-xs text-muted">
-        Tetovo, North Macedonia · {new Date().getFullYear()}
-      </p>
+      <div className="mt-16 border-t border-line pt-8">
+        <p className="font-serif text-lg text-ink">
+          Explainable AI <span className="text-cobalt">·</span> Trustworthy ML{' '}
+          <span className="text-cobalt">·</span> Data Science
+        </p>
+        <p className="mt-3 text-xs text-muted">
+          Tetovo, North Macedonia · {new Date().getFullYear()}
+        </p>
+      </div>
     </section>
   );
 }

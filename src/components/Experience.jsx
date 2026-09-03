@@ -4,25 +4,35 @@ const experience = [
     org: 'Center for Education and Innovative Learning – STEMLab',
     location: 'Tetovo, North Macedonia',
     dates: 'Jan 2026 – Present',
-    current: true
+    current: true,
+    bullets: []
   },
   {
     role: 'Data Scientist Intern',
     org: 'UBS',
     location: 'Zurich, Switzerland',
-    dates: 'Jul 2025 – Oct 2025'
+    dates: 'Jul 2025 – Oct 2025',
+    bullets: [
+      'Applied machine learning algorithms (XGBoost, neural networks) across supervised, unsupervised, and reinforcement learning paradigms, building Python-based solutions with Pandas, scikit-learn, TensorFlow, and PyTorch.',
+      'Presented data-driven insights to internal stakeholders, translating complex analysis into clear, actionable recommendations.'
+    ]
   },
   {
     role: 'Data Scientist',
     org: 'EUTech Engineers Association',
     location: 'Madrid, Spain',
-    dates: 'Jul 2024 – Dec 2024'
+    dates: 'Jul 2024 – Dec 2024',
+    bullets: [
+      'Worked on an IoT-focused data project, using Python and SQL to process sensor data and identify the most relevant variables for analysis.',
+      'Built a predictive model grounded in mathematical study of the underlying data patterns.'
+    ]
   },
   {
     role: 'Computer Systems Administration',
     org: 'EUTech Engineers Association',
     location: 'Madrid, Spain',
-    dates: 'Jul 2023 – Sep 2023'
+    dates: 'Jul 2023 – Sep 2023',
+    bullets: []
   }
 ];
 
@@ -46,6 +56,16 @@ export default function Experience() {
             <p className="mt-0.5 text-sm text-ink-soft">
               {e.org} · {e.location}
             </p>
+            {e.bullets.length > 0 && (
+              <ul className="mt-3 space-y-1.5">
+                {e.bullets.map((b) => (
+                  <li key={b} className="flex gap-2 text-[14px] leading-relaxed text-ink-soft">
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted" />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ol>
