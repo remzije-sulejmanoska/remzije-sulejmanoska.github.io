@@ -10,7 +10,7 @@ const publications = [
     authors: 'R. Sulejmanoska, F. Halili, M. Kasa Halili',
     status:
       'Published in IEEE Xplore · Split, Croatia · September 17–19, 2026',
-    link: null // Add the IEEE Xplore URL when available
+    link: 'https://ieeexplore.ieee.org/document/11761168'
   },
   {
     title:

@@ -4,14 +4,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        paper: '#F7F7F5',
-        ink: '#1A1A2E',
-        'ink-soft': '#4A4A5C',
-        muted: '#6B6B7A',
-        line: '#E2E2DE',
+        paper: '#05060f',
+        ink: '#eef0ff',
+        'ink-soft': '#c3c7e8',
+        muted: '#959abf',
+        line: '#272b52',
         cobalt: {
-          DEFAULT: '#3454D1',
-          dark: '#26409E'
+          DEFAULT: '#8b8cff',
+          dark: '#5eead4'
         }
       },
       fontFamily: {

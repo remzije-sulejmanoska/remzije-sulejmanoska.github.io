@@ -1,3 +1,5 @@
+import useTilt from './useTilt';
+import Scene3D from './components/Scene3D';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import ResearchInterests from './components/ResearchInterests';
@@ -7,8 +9,11 @@ import Experience from './components/Experience';
 import Contact from './components/Contact';
 
 export default function App() {
+  useTilt('#projects article, #publications article, #research .grid > div');
+
   return (
-    <div className="min-h-screen bg-paper">
+    <div className="min-h-screen">
+      <Scene3D />
       <Header />
       <main>
         <Hero />

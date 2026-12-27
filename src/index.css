@@ -12,6 +12,21 @@ body {
 }
 
 ::selection {
-  background: #3454D1;
-  color: #F7F7F5;
+  background: #8b8cff;
+  color: #05060f;
 }
+
+html { color-scheme: dark; }
+body { background: #05060f; }
+.hero-3d h1 { font-size: clamp(2.2rem, 5vw, 4.2rem); line-height: 1.08; background: linear-gradient(100deg, #fff 30%, #a5a6ff 65%, #5eead4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-3d .grid.items-center { grid-template-columns: minmax(0, 1fr); max-width: 40rem; }
+.hero-3d dl { border: 0; max-width: 40rem; }
+.hero-3d dl > div, #projects article, #publications article, #research .grid > div {
+  background: rgba(14, 16, 40, .72); border: 1px solid rgba(139, 140, 255, .28); border-radius: 20px; padding: 26px;
+  backdrop-filter: blur(14px); box-shadow: inset 0 1px 0 #ffffff1a, 0 30px 60px -35px #8b8cff;
+  transition: transform .15s, box-shadow .3s, border-color .3s;
+}
+.hero-3d dl > div { padding: 18px; }
+#projects article:hover, #publications article:hover, #research .grid > div:hover { border-color: #5eead4; box-shadow: 0 30px 70px -25px #5eead466; }
+#projects article:first-of-type { padding: 44px; background: linear-gradient(135deg, rgba(55, 45, 140, .85), rgba(8, 70, 80, .8)); }
+main h2 { font-size: clamp(2rem, 4vw, 3.2rem); }

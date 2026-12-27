@@ -1,4 +1,3 @@
-import NetworkGraphic from './NetworkGraphic';
 
 const focus = ['Explainable AI', 'Trustworthy ML', 'Data Science', 'Applied AI'];
 
@@ -10,8 +9,9 @@ const stats = [
 
 export default function Hero() {
   return (
-    <section id="top" className="mx-auto max-w-4xl px-6 pb-20 pt-10 sm:pt-16">
-      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-6">
+    <section id="top" className="hero-3d flex min-h-screen items-center">
+      <div className="mx-auto w-full max-w-6xl px-6 py-16">
+      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-6">
         <div className="max-w-2xl">
           <div className="flex flex-wrap gap-2">
             {focus.map((f) => (
@@ -72,10 +72,6 @@ export default function Hero() {
             </a>
           </div>
         </div>
-
-        <div className="mx-auto hidden w-full max-w-xs lg:block">
-          <NetworkGraphic />
-        </div>
       </div>
 
       <dl className="mt-14 grid grid-cols-1 gap-x-8 gap-y-6 border-t border-line pt-8 sm:grid-cols-3">
@@ -86,6 +82,7 @@ export default function Hero() {
           </div>
         ))}
       </dl>
+      </div>
     </section>
   );
 }
